@@ -14,3 +14,12 @@
 Thumbs.db
 __pycache__/
 .venv/
+# In case an author saves local results at the root instead of work/
+/idea.md
+/topic.md
+/options*.json
+/novelty*.json
+/novelty*.md
+/sources*.md
+/candidates*.md
+/draft*.md

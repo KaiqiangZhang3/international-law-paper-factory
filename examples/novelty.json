@@ -1,0 +1,119 @@
+{
+  "version": 1,
+  "asOf": "2026-12-14",
+  "question": "一国在记者会上作出明确承诺，履行前又说只是表达合作意愿。后来的说明能证明最初就没有受拘束意图吗？",
+  "claim": "虚构情境。甲国外长承诺五年内每日向乙国通报水位，三天后外交部称只表达意愿。暂认为，若澄清否认原有承诺，应能指出发表当天已经存在的语境依据。",
+  "scope": "小范围试查，检索式节选。核读英文、西班牙文公开材料的相关段落，未设起始年限。Crossref 各取前五项，不含全面的多语种追引和付费专著核查。以下题例不对应真实国家间争端。",
+  "searches": [
+    {
+      "where": "Crossref · query.bibliographic",
+      "query": "interpretation of unilateral acts in international law",
+      "status": "已执行",
+      "result": "取前五项。定位到 Kassoti 论文和 Orakhelashvili 书章，前者另查期刊正文。"
+    },
+    {
+      "where": "Crossref · query.bibliographic",
+      "query": "unilateral declarations intention to be bound",
+      "status": "已执行",
+      "result": "取前五项，含强制管辖和商法等不同问题，不能一概视为直接竞争。"
+    },
+    {
+      "where": "公开网页 · 西班牙语",
+      "query": "\"la práctica ulterior\" \"actos unilaterales\" interpretación del acto unilateral Estado autor efectos promesa derecho internacional -site:un.org",
+      "status": "已执行",
+      "result": "定位到编纂综述附录中的提案，另查国际法委员会文件区别其地位。"
+    },
+    {
+      "where": "联合国法律事务厅 · 公开网页",
+      "query": "\"subsequent conduct\" \"author\" interpretation fourth report unilateral acts site:legal.un.org interpretation subsequent statements unilateral act",
+      "status": "已执行",
+      "result": "核对第 2855 次会议记录，第 58 段为特别报告员发言。"
+    },
+    {
+      "where": "按注释回查裁判",
+      "query": "Belgium v. Senegal, Order of 28 May 2009, paras 67–74",
+      "status": "已执行",
+      "result": "从 Kassoti 注 123–124 回查法院命令。第 70、71 段分述两个不同主体的发言。"
+    },
+    {
+      "where": "联合国法律事务厅 · 2006 年指导原则",
+      "query": "site:legal.un.org guiding principles declarations subsequent intent conduct 2006 unilateral acts principles 3 7 10",
+      "status": "已执行",
+      "result": "核查原则 3、5、7、10 及相关评注。"
+    },
+    {
+      "where": "下一轮 · 引用追踪",
+      "query": "Kassoti 2022 及相关书章的后续引用",
+      "status": "计划",
+      "result": "重点找争议前、履行前的反向说明。计划尚未执行。"
+    }
+  ],
+  "sources": [
+    {
+      "kind": "研究",
+      "title": "Eva Kassoti, Interpretation of Unilateral Acts in International Law (2022)",
+      "url": "https://link.springer.com/article/10.1007/s40802-022-00223-z",
+      "read": "原文",
+      "pinpoint": "第 3 节，注 74–80、122–125 附近正文，特别是注 124",
+      "position": "作者区分承诺是否成立与承诺的内容。判断意图重在客观表现，并借比利时诉塞内加尔案讨论声明人身份及后来的澄清。",
+      "overlap": "事后说明可能影响判断这个论点已有直接讨论。",
+      "difference": "文章在注 124 附近把澄清与当庭代表的发言相连。对照下列命令第 70–71 段，元首本人的澄清与听证中的保证应分读。该处没有给出在履行前否认受拘束意图的证明门槛。"
+    },
+    {
+      "kind": "法源",
+      "title": "国际法院 · 比利时诉塞内加尔案，临时措施命令（2009 年 5 月 28 日）",
+      "url": "https://icj-web.leman.un-icc.cloud/sites/default/files/case-related/144/144-20090528-ORD-01-00-BI.pdf#page=37",
+      "read": "原文",
+      "pinpoint": "第 67–68、70–74 段，双语文本 PDF 第 35、37 页",
+      "position": "第 70 段记录元首后来对其讲话作出澄清。第 71 段另述塞内加尔在听证中的正式保证。法院据此审查当日风险与紧迫性。",
+      "overlap": "发言人和时间顺序会影响对后续证据的理解，不能只凭学者转述。",
+      "difference": "消除当下风险的保证，与追溯说明最初是否承诺，是两个问题。程序裁定没有裁断题例中的实体争议。"
+    },
+    {
+      "kind": "研究",
+      "title": "N. Guerrero Peniche 与 V. Rodríguez Cedeño, Los actos unilaterales de los Estados en derecho internacional (2003)",
+      "url": "https://revistas.juridicas.unam.mx/index.php/derecho-internacional/article/download/59/87?inline=1",
+      "read": "原文",
+      "pinpoint": "第 V 节及第 VII 节附录 D，第 10 条草案第 3 款",
+      "position": "文章介绍编纂工作，所附方案提出在解释时考虑适用该单方行为的后续实践。",
+      "overlap": "将后续材料引入解释的思路已经出现。",
+      "difference": "履行实践与履行开始前的反向说明有别。该条是提案，不能直接归为委员会最终立场。"
+    },
+    {
+      "kind": "法源",
+      "title": "国际法委员会第 2855 次会议记录，特别报告员 Rodríguez Cedeño 发言（2005）",
+      "url": "https://legal.un.org/ilc/documentation/english/summary_records/a_cn4_sr2855.pdf#page=7",
+      "read": "原文",
+      "pinpoint": "第 58 段，PDF 第 7 页",
+      "position": "报告员将国家后续行为列入判断单方行为是否产生法律效果的因素。",
+      "overlap": "这直接削弱了把后续行为有无关联当作创新点的理由。",
+      "difference": "这是特别报告员个人总结。与上述西语论文有共同作者，不能当作两个独立立场，也未决定澄清应有的证明力。"
+    },
+    {
+      "kind": "法源",
+      "title": "国际法委员会 · 能够产生法律义务的国家单方面声明所适用的指导原则及评注（2006）",
+      "url": "https://legal.un.org/ilc/texts/instruments/english/commentaries/9_9_2006.pdf",
+      "read": "原文",
+      "pinpoint": "原则 3、5 评注第 3 段、7 及 10",
+      "position": "原则 5 的评注举例说明多次方向一致的表态可以整体观察。认定义务、解释内容与撤销义务还须分别处理。",
+      "overlap": "第二次发言也可能与第一次共同形成承诺，不能预设它只是一份事后证据。",
+      "difference": "两次表态方向相反时能否照用这一思路，仍须论证。文件没有设定三天的固定期限。"
+    },
+    {
+      "kind": "研究",
+      "title": "Alexander Orakhelashvili, Interpretation of Unilateral Acts and Statements (2008)",
+      "url": "https://doi.org/10.1093/acprof:oso/9780199546220.003.0014",
+      "read": "题录",
+      "pinpoint": "Crossref 书章题录",
+      "position": "本轮未核书章正文，无法判断具体主张。",
+      "overlap": "题名提示相关，尚不能确认重合。",
+      "difference": "取得正文并核对相关段落前，不据此排除竞争。"
+    }
+  ],
+  "closest": 1,
+  "decision": "收窄",
+  "reason": "“后来的话有证据价值”已有人讨论。最接近的论文还给出了具体例子。回到命令原文，澄清原话和另作保证解决的是不同问题。",
+  "contribution": "先区分共同形成承诺、说明既有意思和撤销已成立义务。集中检验履行开始前的反向澄清，是否需要声明当时语境的独立印证。",
+  "objection": "纠正发生在争议爆发前，速度本身可能有证明力。若两次声明本来就是一个尚未完成的沟通过程，要求独立印证或许从一开始就问错了问题。",
+  "next": "补查书章和后续引文。寻找首次表态、反向说明、开始履行与争议发生时间都能确定的实例。若只能找到后续另作保证的案件，改写成证据功能的个案辨析，搁置一般门槛主张。"
+}
