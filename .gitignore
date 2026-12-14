@@ -1,0 +1,16 @@
+# Local writing belongs on this machine. The public repository tracks only the kit.
+/work/
+/private/
+/output/
+*.docx
+*.pdf
+*.zip
+*.bib
+*.ris
+*.env
+.env*
+*.log
+.DS_Store
+Thumbs.db
+__pycache__/
+.venv/
