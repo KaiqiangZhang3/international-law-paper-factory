@@ -2,7 +2,7 @@
 
 **从一个疑问出发，在 Codex 里比较选题、找出最接近的研究，判断自己的论证还有哪一步值得写。** 不用先有文献库、旧稿或定好的题目。中文起始页可离线使用。研究、检索和写作需要你自己的 Codex 环境。
 
-[下载 v0.2.0](https://github.com/KaiqiangZhang3/international-law-paper-factory/releases/download/v0.2.0/International-Law-Paper-Factory-v0.2.0.zip)　·　[看一次完整选题示例](examples/first-question.md)
+[下载 v0.3.0](https://github.com/KaiqiangZhang3/international-law-paper-factory/releases/download/v0.3.0/International-Law-Paper-Factory-v0.3.0.zip)　·　[看一次完整选题示例](examples/first-question.md)
 
 ## 最快开始
 
@@ -25,7 +25,7 @@ Codex 使用[项目说明 AGENTS.md](https://developers.openai.com/codex/guides/
 - **想为一篇论文建独立文件夹**　点「下载独立项目 ZIP」。解压至新的位置，在 Codex 打开其中的 `paper` 文件夹，发送 `START.txt` 内的启动语。原始想法已保存在 `work/paper/idea.md`，无需再粘贴。
 - **比较候选问题**　在「比较问题」打开 Codex 生成的 `options.json`，选择你想研究的那一问，复制下一轮任务发回**原项目**。也可以直接留在对话中选。文件格式见 [AGENTS.md](AGENTS.md)，页面自带一份未查证的虚构示例。
 
-## v0.2 · 检验新意
+## 检验新意
 
 已有论点可以跳过选题，在网页「03 检验新意」输入主张，复制任务给 Codex。也可直接在项目对话中提出请求。网页只在本机运行，检索和阅读在 Codex 或作者选择的数据库里进行。
 
@@ -36,6 +36,18 @@ Codex 使用[项目说明 AGENTS.md](https://developers.openai.com/codex/guides/
 **先看一个实查示例。** 在「03 检验新意」点「看一份实查示例」。场景沿用虚构的外交承诺，文献和案件取自公开资料。[Kassoti 的论文](https://link.springer.com/article/10.1007/s40802-022-00223-z) 在注 123–124 附近讨论后续澄清。回查[国际法院 2009 年命令第 70–74 段](https://icj-web.leman.un-icc.cloud/sites/default/files/case-related/144/144-20090528-ORD-01-00-BI.pdf#page=37)，注意元首后来澄清与当庭另作保证的区别。能否消除眼下风险，和能否证明最初没有受拘束意图，须分别论证。[示例数据与核查范围](examples/novelty.json)。
 
 **判断的边界。** 页面按文件中的阅读程度、定位和检索状态检查必要条件。缺少已执行的查询或有原文定位的竞争研究时，建议会回到“待核”。网页不能验证模型是否真的读了原文，也不能认定首创。仍须回到实际材料。有权威法源不等于已经比较过相关学说。详见 [核查方法与文件格式](REVIEW-GUIDE.md)。
+
+## v0.3 · 个人资料库
+
+在「03 检验新意」打开实查示例，填项目名，点「收入个人资料库」。在「04 个人资料库」搜 `Kassoti`，为同一份研究添加另一篇论文的摘记。也可以手动录入材料。选择项目、类别和阅读程度后，勾选需要的条目，导出摘记或复制任务到 Codex，请它针对新命题重新核对原文。[分项目复用、备份和恢复](LIBRARY.md)。
+
+网页默认只在当前页面保留资料。**关闭或刷新前先下载全库备份**。下次用「合并 library.json」恢复。自愿开启浏览器记忆时会在本地保留未加密副本，换浏览器、清除浏览数据或更换目录时可能丢失。备份包含各项目的私人摘记，不包含 PDF 和主稿。独立项目 ZIP 不带入个人资料库。
+
+## 英文论文写作
+
+起草和修订英文研究论文时，Codex 按 [英文写作说明](WRITING.md) 区分法源、前人论证和作者需要证明的推论。可在对话中指定期刊、语言和主稿。举例可以这样说：
+
+> 请按美国国际法期刊研究论文的语体写引言。把最接近的学说解释到持该说的人也能接受的程度，再说明我的论证能改变哪一项法律后果。只用本项目已核实的材料。用 Word 另存新稿，保留原稿。
 
 ## 可选工具 · Crossref 题录发现
 
@@ -65,15 +77,15 @@ python3 tools/discover.py --query "interpretation of unilateral acts in internat
 
 - 「先讨论」不检索公开网站。使用 Codex 仍会把你选择的内容提交给所用的模型服务。需要保密的事实，应先自行匿名化。
 - 题目、反例和创新性判断需要查证。示例不代表现行法律结论。核查时要区分原文、转引、个别意见与文章自己的推论。
-- 起始页刷新会清空输入。下载的独立项目包含原始想法，手动压缩整个目录也会包含私稿。请只分享上方的干净发行包。若使用 Git，`.gitignore` 只防止常规误加，已跟踪或强制添加的文件不受保护。
+- 起始页刷新会清空未保存的输入。下载的独立项目包含原始想法，手动压缩整个目录也会包含私稿。请只分享上方的干净发行包。若使用 Git，`.gitignore` 只防止常规误加，已跟踪或强制添加的文件不受保护。
 - 更新时解压到新目录，将需要保留的 `work/` 另行备份再迁入。不要直接覆盖旧项目。
 
 ## 维护
 
-使用者无需运行测试。修改 `AGENTS.md`、`REVIEW-GUIDE.md`、`.gitignore`、示例数据或报告读取器后，先用 `python3 tools/check.py --sync` 同步单文件页面，再检查。以下维护测试需要 Python 和 Node.js，不联网。
+使用者无需运行测试。修改 `AGENTS.md`、`REVIEW-GUIDE.md`、`LIBRARY.md`、`WRITING.md`、`.gitignore`、示例数据、报告或资料库脚本后，先用 `python3 tools/check.py --sync` 同步单文件页面，再检查。以下维护测试需要 Python 和 Node.js，不联网。
 
 ```sh
 python3 tools/check.py
 python3 -B -m unittest discover -s tests
-node --test tests/review.test.js
+node --test tests/*.test.js
 ```

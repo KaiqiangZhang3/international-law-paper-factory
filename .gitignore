@@ -23,3 +23,5 @@ __pycache__/
 /sources*.md
 /candidates*.md
 /draft*.md
+/library*.json
+/library/
